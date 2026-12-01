@@ -9,7 +9,7 @@ export interface HeatedBedRequest {
 
 export class HeatedBedService {
   private readonly log = new Logger('heated-bed');
-  private readonly maxRetries = 2;
+  private readonly maxRetries = 6;
 
   async handle(req: HeatedBedRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
